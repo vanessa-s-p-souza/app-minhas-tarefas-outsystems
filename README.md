@@ -4,6 +4,23 @@ Aplicação web de gerenciamento de tarefas desenvolvida com **OutSystems Develo
 
 O app permite organizar tarefas por categoria, acompanhar o que está pendente, concluir ou reabrir tarefas e navegar pelas telas com login e controle de acesso por Role.
 
+## Telas
+
+### Tarefas 
+
+![Tela de tarefas](tarefas.png)
+
+![Lista de tarefas](tarefas-lista.png)
+
+### Categorias
+
+![Tela de categorias](categoria.png)
+
+### Criar tarefa
+
+![Formulário de tarefa](tarefa-detalhe.png)
+
+
 ## Funcionalidades
 
 - Criar, editar, concluir e reabrir tarefas
